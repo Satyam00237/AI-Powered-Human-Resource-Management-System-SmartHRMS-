@@ -12,6 +12,9 @@ const handleResponse = async (response) => {
   return response.json();
 };
 
+
+
+
 const getAuthHeaders = (contentType = 'application/json') => {
   const saved = localStorage.getItem('smart_hrms_user');
   const user = saved ? JSON.parse(saved) : null;
