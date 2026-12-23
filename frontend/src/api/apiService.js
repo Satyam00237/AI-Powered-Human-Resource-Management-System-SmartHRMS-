@@ -38,6 +38,7 @@ export const apiService = {
     return handleResponse(res);
   },
 
+
   async register(userData) {
     const res = await fetch(`${API_BASE}/auth/register`, {
       method: 'POST',
@@ -247,6 +248,7 @@ export const apiService = {
     return handleResponse(res);
   },
 
+  
   async askHRAssistant(question, context) {
     const res = await fetch(`${API_BASE}/ai/chatbot`, {
       method: 'POST',
