@@ -247,6 +247,7 @@ export const apiService = {
     });
     return handleResponse(res);
   },
+
   
   async askHRAssistant(question, context) {
     const res = await fetch(`${API_BASE}/ai/chatbot`, {
